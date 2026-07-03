@@ -1,0 +1,29 @@
+:root {
+  --fondo-oscuro: #141210;
+  --fondo-tarjeta: #1e1b18;
+  --fondo-input: #2b2622;
+  --dorado-principal: #d4af37;
+  --dorado-opaco: #aa8453;
+  --blanco-crema: #f5efe6;
+}
+
+body {
+  margin: 0;
+  background-color: var(--fondo-oscuro);
+  color: var(--blanco-crema);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Personalización del Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--fondo-oscuro);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--fondo-tarjeta);
+  border: 1px solid var(--dorado-principal);
+  border-radius: 4px;
+}
